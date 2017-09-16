@@ -1,1 +1,2 @@
-![Wireframe Instructions](https://www.draw.io/?client=1)
+# Dashboard
+![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/blob/master/Osono%20Wire%20Frames.png)
