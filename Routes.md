@@ -8,20 +8,21 @@
 ## teams
 
 * GET /api/teams - returns all teams
-* POST /api/teams - create new teams
-* DELETE /api/teams/:id - delete a team
+* POST /api/teams - create a new team
+* PATCH /api/teams/:id - update a team
 
 ## projects
 
 * GET /api/projects - returns all projects
 * POST /api/projects - creates new project
-* DELETE /api/projects/:id - delete a project
+* PATCH /api/projects/:id - update a projects
 
 ## tasks
 
 * GET /api/tasks - returns all tasks
-* POST /api/tasks - creates new tasks
-* DELETE /api/tasks/:id - delete a task
+* POST /api/tasks - creates a new tasks
+* PATCH /api/tasks/:id - update a task
+
 
 # Frontend Routes
 * /login - new session
