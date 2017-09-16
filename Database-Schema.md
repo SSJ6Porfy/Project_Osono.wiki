@@ -24,7 +24,7 @@ Column Name | Data Type | Details |
 ------------|-----------|---------|
 user_id | integer | null: false
 name | string | null: false, indexed
-description | string | null: false
+department | string | null: false
 timestamps | datetime | null: false
 
 # Tasks
