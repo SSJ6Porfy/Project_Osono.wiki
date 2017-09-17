@@ -46,7 +46,7 @@
   * State: ui, teams[id], users[id]
   * Route: /#/teams/
 
-* Jumbotron:
+## Jumbotron:
 
   * **ProjectShowContainer, ProjectShow**
   * State: ui, projects[id], users[id]
