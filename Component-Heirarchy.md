@@ -8,7 +8,7 @@
      * Sidebar
         * Projects
         * Teams
-     * Jumbotron
+     * Osonoview
        * Tasks
        * Projects
        * User Profile
@@ -46,7 +46,7 @@
   * State: ui, teams[id], users[id]
   * Route: /#/teams/
 
-## Jumbotron:
+## Osonoview:
 
   * **ProjectShowContainer, ProjectShow**
   * State: ui, projects[id], users[id]
