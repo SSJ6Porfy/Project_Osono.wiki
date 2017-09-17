@@ -8,7 +8,7 @@
      * Sidebar
         * Projects
         * Teams
-     *Jumbtron
+     * Jumbtron
        * Tasks
        * Projects
        * User Profile
