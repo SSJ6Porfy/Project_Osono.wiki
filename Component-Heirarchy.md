@@ -7,10 +7,11 @@
      * Navigation Bar
      * Sidebar
         * Projects
-          * Tasks
         * Teams
-     * Tasks
-     * User Profile
+     *Jumbtron
+       * Tasks
+       * Projects
+       * User Profile
 
 # Session
 
@@ -23,8 +24,13 @@
 ## Navigation Bar
 
 * Components:
+
   * SessionButtonContainer, SessionButton
   * State: session
+
+  * TaskIndexContainer, TaskIndex
+  * state: ui, tasks, user[id]
+  * Route: /#/tasks 
 
 # Sidebar
 
@@ -34,6 +40,22 @@
 
   * ProjectIndexContainer, ProjectIndex 
   * State: ui, projects[id], users[id]
+  * Route: /#/projects/
+
+  * TeamsIndexContainer, TeamsIndex 
+  * State: ui, teams[id], users[id]
+  * Route: /#/teams/
+
+* Jumbotron:
+
+  * ProjectShowContainer, ProjectShow
+  * State: ui, projects[id], users[id]
   * Route: /#/projects/:id
 
+  * TaskDetailContainer, TaskDetail
+  * State: ui, tasks[id], users[id]
+  * Route: /#/tasks/:id
 
+  * UserProfileContainer, UserProfile
+  * State: ui, users[id]
+  * Route: /#/users/:id
