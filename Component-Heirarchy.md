@@ -15,7 +15,7 @@
 
 # Session
 
-* SessionFormContainer + SessionForm
+* **SessionFormContainer + SessionForm**
 * Route: /#/login and /#/signup
 * State: errors.login
 
@@ -25,10 +25,10 @@
 
 * Components:
 
-  * SessionButtonContainer, SessionButton
+  * **SessionButtonContainer, SessionButton**
   * State: session
 
-  * TaskIndexContainer, TaskIndex
+  * **TaskIndexContainer, TaskIndex**
   * state: ui, tasks, user[id]
   * Route: /#/tasks 
 
@@ -38,24 +38,24 @@
 
 * Components:
 
-  * ProjectIndexContainer, ProjectIndex 
+  * **ProjectIndexContainer, ProjectIndex** 
   * State: ui, projects[id], users[id]
   * Route: /#/projects/
 
-  * TeamsIndexContainer, TeamsIndex 
+  * **TeamsIndexContainer, TeamsIndex** 
   * State: ui, teams[id], users[id]
   * Route: /#/teams/
 
 * Jumbotron:
 
-  * ProjectShowContainer, ProjectShow
+  * **ProjectShowContainer, ProjectShow**
   * State: ui, projects[id], users[id]
   * Route: /#/projects/:id
 
-  * TaskDetailContainer, TaskDetail
+  * **TaskDetailContainer, TaskDetail**
   * State: ui, tasks[id], users[id]
   * Route: /#/tasks/:id
 
-  * UserProfileContainer, UserProfile
+  * **UserProfileContainer, UserProfile**
   * State: ui, users[id]
   * Route: /#/users/:id
