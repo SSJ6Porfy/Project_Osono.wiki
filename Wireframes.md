@@ -15,3 +15,12 @@
 
 # Log In
 ![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/blob/master/Osono%20Wire%20Frames4.png)
+
+# New Project Form
+![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/blob/master/Osono%20Wire%20Frames7.png)
+
+# New Task Form
+![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/blob/master/Osono%20Wire%20Frames8.png)
+
+# New Team Form
+![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/blob/master/Osono%20Wire%20Frames9.png)
