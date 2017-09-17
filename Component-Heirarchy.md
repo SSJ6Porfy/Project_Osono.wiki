@@ -11,3 +11,11 @@
         * Teams
      * Tasks
      * User Profile
+
+# Nav-Bar
+
+## Nav-Bar
+
+* Components:
+  * SessionButtonsContainer + SessionButtons
+  * State: session
