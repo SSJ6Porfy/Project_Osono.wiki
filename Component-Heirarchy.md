@@ -12,10 +12,10 @@
      * Tasks
      * User Profile
 
-# Nav-Bar
+# Navigation Bar
 
-## Nav-Bar
+## Navigation Bar
 
 * Components:
-  * SessionButtonsContainer + SessionButtons
+  * SessionButtonContainer, SessionButton
   * State: session
