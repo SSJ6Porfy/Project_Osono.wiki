@@ -27,8 +27,12 @@
 
 
 # Frontend Routes
-* /login - new session
-* /signup - new user
+* /splash - page
 * /dashboard - main
-* /projects/new - new project
-* /teams/new - new team
+* /teams/id - 
+* /projects/id -
+* /projects/id/tasks/
+* /users/id/tasks
+* /teams/id/projects
+* /teams
+* /projects
