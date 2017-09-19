@@ -35,7 +35,7 @@ project_id | integer | null: false, indexed
 name | string | null: false, indexed
 description | text | 
 timestamps | datetime | null: false
-status | boolean | null: false
+completed | boolean | null: false
 
 # Team Members
 Column Name | Data Type | Details |
