@@ -5,14 +5,12 @@
         id: 1,
         title: "capture the iron throne",
         description: "by making alliances",
-        user_id: 11,
         complete?: false
       },
       2: {
         id: 2,
         title: "Defeat all enemies",
         body: "Starting with Tyrion",
-        user_id: 2,
         complete?: true
       }
     },
@@ -33,25 +31,21 @@
     projects: {
       1: {
         id: 2,
-        user_id: 2,
         title: "Expand Empire",
         description: "Conquer All"
       },
       5: {
         id: 2,
-        user_id: 23,
         title: "Save all of Westeros",
         description: "Defeat the White Walkers"
       }
     },
     teams: {
       1: {
-        team_leader_id: 2,
         name: "House Lannister",
         description: "Royal House"
       },
      2: {
-        team_leader_id: 11,
         name: "House Stark",
         description: "Royal House"
      }
