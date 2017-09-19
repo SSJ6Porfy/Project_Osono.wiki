@@ -1,6 +1,6 @@
-# React Component Heirarchy
+# React Component Hierarchy
 
-## Functional Component Heirarchy
+## Functional Component Hierarchy
 
  * Root
    * App
