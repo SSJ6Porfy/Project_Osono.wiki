@@ -16,17 +16,19 @@
 * GET /api/projects - returns all projects
 * POST /api/projects - creates new project
 * PATCH /api/projects/:id - update a projects
+* DELETE /api/projects/:id - delete a project
 
 ## tasks
 
 * GET /api/tasks - returns all tasks
 * POST /api/tasks - creates a new tasks
 * PATCH /api/tasks/:id - update a task
+* DELETE /api/tasks/:id - delete a project
 
 
 # Frontend Routes
 * /login - new session
 * /signup - new user
-* /users/:userId - user profile
+* /dashboard - main
 * /projects/new - new project
 * /teams/new - new team
