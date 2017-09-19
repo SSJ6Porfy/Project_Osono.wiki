@@ -1,5 +1,5 @@
 # Task Dashboard
-![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/wireframes/Osono%20Wire%20Frames.png)
+![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/blob/master/wireframes/Osono%20Wire%20Frames.png)
 
 # Project Dashboard
 ![Wireframe Instructions](https://github.com/SSJ6Porfy/Project_Osono/blob/master/Osono%20Wire%20Frames2.png)
