@@ -4,6 +4,7 @@
 
 * GET /api/users - returns all users
 * POST /api/users - sign up
+* PATCH /api/users/:id - update user info
 
 ## teams
 
