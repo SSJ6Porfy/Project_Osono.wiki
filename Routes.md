@@ -29,7 +29,7 @@
 
 # Frontend Routes
 * /splash - page
-* /dashboard - main
+* /osonoview - main
 * /teams/id - 
 * /projects/id -
 * /projects/id/tasks/
