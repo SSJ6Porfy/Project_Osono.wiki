@@ -28,11 +28,11 @@
 
 
 # Frontend Routes
-* /splash - page
-* /osonoview - main
+* /splash - page - done
+* /osonoview - main - done
 * /teams/id - 
-* /projects/id -
-* /projects/id/tasks/
+* /projects/id - done
+* /projects/id/tasks/ - done
 * /users/id/tasks
 * /teams/id/projects
 * /teams
